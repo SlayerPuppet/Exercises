@@ -48,6 +48,14 @@ try:
         out_degrees = [len(edges) for edges in graph]
         print(f"Out-degrees: {out_degrees}")
 
+        # Find the maximum out-degree
+        max_out_degree = max(out_degrees) if out_degrees else 0
+        print(f"Maximum out-degree: {max_out_degree}")
+
+        # Find all vertices with the maximum out-degree
+        for vertex, degree in enumerate(out_degrees):
+            if degree == max_out_degree:
+                print(f"Vertex with maximum out-degree: {vertex} (Out-degree: {degree})")
         
 
 except FileNotFoundError:
